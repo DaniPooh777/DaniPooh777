@@ -22,18 +22,20 @@ Después llegó el desarrollo web. Construí mi **primera página web con Python
 
 Ahora estoy de vuelta en el juego, pero con una mochila mucho más pesada. **Retomé ROGUETHON aplicando todo lo aprendido**, esta vez integrando IA para dar forma a mis ideas de una manera que antes no podía. Mi objetivo es hacer la **versión 2.0**. No uso la IA como muleta, sino como herramienta: siguiendo la metodología de **Gentleman Programming**, al estilo **Tony Stark y Jarvis**, donde yo dirijo y la IA ejecuta, pero el aprendizaje nunca se delega.
 
+En paralelo llegó mi primer proyecto con versión estable: **Editor Calendario Sencillo**, una aplicación en **TypeScript** para armar el calendario del mes a mano —eventos, repeticiones, leyenda, notas y exportación del mes como PNG— con todo funcionando en el navegador: sin cuentas, sin nube y sin que nada viaje a un servidor. Ahí estoy aprendiendo lo que Python no me enseñaba: tipado, estado en el cliente y lo que cuesta pulir una interfaz hasta que se siente terminada.
+
 ## 🛠️ Stack
 
 <h4 align="center">Lenguajes</h4>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,html,css,markdown" alt="Lenguajes" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,html,css,markdown" alt="Lenguajes" />
 </p>
 
 <h4 align="center">Herramientas</h4>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=git,nodejs,vite,vscode,figma" alt="Herramientas" />
 </p>
 
 <h4 align="center">IA</h4>
@@ -44,9 +46,17 @@ Ahora estoy de vuelta en el juego, pero con una mochila mucho más pesada. **Ret
   <img src="https://img.shields.io/badge/OpenCode-000000?style=flat-square" />
 </p>
 
-## 🎮 Proyecto destacado
+## 🚀 Proyectos destacados
 
-**[ROGUETHON](https://github.com/DaniPooh777/ROGUETHON)** — proyecto personal para aprender a desarrollar un proyecto grande, aplicar lo aprendido en Python y ahora también estoy integrando conocimientos de IA en él.
+**[ROGUETHON](https://github.com/DaniPooh777/ROGUETHON)** — roguelike ASCII en Python, hoy en camino a su 2.0 con IA integrada. Mi proyecto para aprender a desarrollar algo grande.
+
+**[Editor Calendario Sencillo](https://github.com/DaniPooh777/Editor_Calendario_Sencillo)** — aplicación web en TypeScript con la **versión 1.0.0** publicada. Calendario mensual hecho a mano, exportable a PNG y funcionando 100% en local.
+
+## 🌱 Open source
+
+Participo en los proyectos que uso a diario. Mi último reporte:
+
+- [gentle-ai #6409](https://github.com/Gentleman-Programming/gentle-ai/issues/6409) — *Gentle Vim stays disabled on Pi 1.8.0: audited editor version list stops at 1.6.1*
 
 ## 📊 Stats
 
