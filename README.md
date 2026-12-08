@@ -62,9 +62,9 @@ Participo en los proyectos que uso a diario. Mi último reporte:
 
 <div align="center">
 
-<img width="100%" alt="Resumen de GitHub de DaniPooh777: contribuciones totales, repositorios públicos y fecha de alta" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniPooh777&theme=tokyonight" />
+<img alt="Racha de contribuciones de DaniPooh777" src="https://streak-stats.demolab.com?user=DaniPooh777&hide_border=true&locale=es&background=060407&border=28121E&stroke=28121E&ring=F095C8&fire=F095C8&currStreakNum=F6EFF3&sideNums=F095C8&currStreakLabel=A78E9B&sideLabels=F6EFF3&dates=A78E9B&excludeDaysLabel=A78E9B" />
 
-<img alt="Racha de contribuciones de DaniPooh777" src="https://streak-stats.demolab.com?user=DaniPooh777&theme=tokyonight&hide_border=true&locale=es" />
+<img width="100%" alt="Resumen de GitHub de DaniPooh777: contribuciones totales, repositorios públicos y fecha de alta" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniPooh777&bg_color=060407&title_color=F095C8&text_color=F6EFF3&icon_color=F095C8&border_color=28121E&chart_color=F095C8" /> />
 
 </div>
 
