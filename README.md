@@ -38,12 +38,13 @@ En paralelo llegó mi primer proyecto con versión estable: **Editor Calendario 
   <img src="https://skillicons.dev/icons?i=git,nodejs,vite,vscode,figma" alt="Herramientas" />
 </p>
 
-<h4 align="center">IA</h4>
+<h4 align="center">Ecosistema de Gentleman Programming</h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCode-000000?style=flat-square" />
+  <a href="https://github.com/Gentleman-Programming/gentle-ai"><img src="https://img.shields.io/github/stars/Gentleman-Programming/gentle-ai?label=Gentle-AI&style=flat-square&labelColor=28121E&color=F095C8&logo=github&logoColor=F6EFF3" alt="Gentle-AI" /></a>
+  <a href="https://github.com/Gentleman-Programming/engram"><img src="https://img.shields.io/github/stars/Gentleman-Programming/engram?label=Engram&style=flat-square&labelColor=28121E&color=F095C8&logo=github&logoColor=F6EFF3" alt="Engram" /></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-shell"><img src="https://img.shields.io/github/stars/Gentleman-Programming/gentle-shell?label=Gentle%20Shell&style=flat-square&labelColor=28121E&color=F095C8&logo=github&logoColor=F6EFF3" alt="Gentle Shell" /></a>
+  <a href="https://github.com/Gentleman-Programming/gentle-shell-gpui"><img src="https://img.shields.io/github/stars/Gentleman-Programming/gentle-shell-gpui?label=Gentle%20Shell%20Desktop&style=flat-square&labelColor=28121E&color=F095C8&logo=github&logoColor=F6EFF3" alt="Gentle Shell Desktop" /></a>
 </p>
 
 ## 🚀 Proyectos destacados
