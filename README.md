@@ -62,7 +62,9 @@ Participo en los proyectos que uso a diario. Mi último reporte:
 
 <div align="center">
 
-![GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/DaniPooh777?cardType=level&theme=tokyonight&preferLogin=true&Title=3BDDB0)
+<img width="100%" alt="Resumen de GitHub de DaniPooh777: contribuciones totales, repositorios públicos y fecha de alta" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniPooh777&theme=tokyonight" />
+
+<img alt="Racha de contribuciones de DaniPooh777" src="https://streak-stats.demolab.com?user=DaniPooh777&theme=tokyonight&hide_border=true&locale=es" />
 
 </div>
 
